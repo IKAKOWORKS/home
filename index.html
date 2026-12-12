@@ -653,6 +653,10 @@
     .nav-links{font-size:.8rem;}
     footer{font-size:.76rem;}
     @media(max-width:900px){.section-head{grid-template-columns:1fr;}}
+    .room-copy .hero-sub{font-family:var(--sans);font-style:normal;font-weight:400;font-size:clamp(.95rem,1.25vw,1.1rem);letter-spacing:.14em;}
+    @media (max-aspect-ratio:1/1){
+      .room-copy .hero-title{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+    }
   </style>
 </head>
 <body>
@@ -695,7 +699,6 @@
       </div>
       <div class="room-copy">
         <p class="room-catch">日常を、もっと豊かに。</p>
-        <p class="eyebrow">ONLINE SHOPS &amp; DESIGN</p>
         <h1 class="hero-title" id="hero-title">IKAKOWORKS</h1>
         <p class="hero-sub">Interior art, digital design &amp; e-commerce</p>
         <p class="room-hint">部屋の中の物を押すと、それぞれのページへ移ります</p>
