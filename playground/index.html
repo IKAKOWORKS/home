@@ -448,6 +448,27 @@
     @media(max-width:360px){
       .work-grid{grid-template-columns:1fr;}
     }
+    /* ===== 2026-12-12 調整（トップに合わせる） ===== */
+    .section-head{grid-template-columns:minmax(0,1fr) minmax(0,440px);}
+    .hero-text{font-size:1rem;}
+    .section-lead{font-size:.95rem;}
+    .tile-word{font-size:.94rem;}
+    .work-label{font-size:.72rem;letter-spacing:.2em;}
+    .work-desc{font-size:.9rem;}
+    .work-go{font-size:.76rem;}
+    .moca-lead{font-size:.97rem;}
+    .back-box .back-text{font-size:.97rem;}
+    .btn{font-size:.82rem;letter-spacing:.2em;}
+    .nav-links{font-size:.8rem;}
+    footer{font-size:.76rem;}
+    .hero-sub{font-style:normal;font-weight:400;font-size:clamp(1.1rem,1.6vw,1.35rem);letter-spacing:.1em;}
+    @media(max-width:900px){.section-head{grid-template-columns:1fr;}}
+    @media(max-width:520px){
+      .work-title{font-size:.95rem;}
+      .work-desc{font-size:.84rem;}
+      .work-label{font-size:.66rem;letter-spacing:.16em;}
+      .tile-word{font-size:.82rem;}
+    }
   </style>
 </head>
 <body>
@@ -476,7 +497,6 @@
   <main id="top">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-inner reveal">
-        <p class="eyebrow">GAMES &amp; TOOLS</p>
         <h1 class="hero-title" id="hero-title">PLAYGROUND</h1>
         <p class="hero-sub">Tarot, games &amp; little web tools</p>
         <p class="hero-text">モカちゃんが登場するシリーズ作品、タロット占い、ブラウザゲーム、ちょっと便利なツールなど、IKAKOWORKSがつくってみたかったものを自由に並べています。すべてブラウザでそのまま遊べます。</p>
@@ -485,9 +505,7 @@
 
     <section class="section" id="moca" aria-labelledby="moca-title">
       <div class="section-head reveal">
-        <p class="section-no">01</p>
         <div>
-          <p class="section-kicker">Moca series</p>
           <h2 class="section-title" id="moca-title">Moca's World</h2>
         </div>
         <p class="section-lead">天使の翼を持つ白猫「モカちゃん」となかまたちが登場するシリーズ作品です。どの作品も世界観がつながっています。</p>
@@ -553,9 +571,7 @@
 
     <section class="section" id="tarot" aria-labelledby="tarot-title">
       <div class="section-head reveal">
-        <p class="section-no">02</p>
         <div>
-          <p class="section-kicker">Tarot</p>
           <h2 class="section-title" id="tarot-title">Tarot Works</h2>
         </div>
         <p class="section-lead">ブラウザで手軽に引けるタロット占いのシリーズです。目的別に4種類あります。</p>
@@ -622,9 +638,7 @@
 
     <section class="section" id="games" aria-labelledby="games-title">
       <div class="section-head reveal">
-        <p class="section-no">03</p>
         <div>
-          <p class="section-kicker">Games</p>
           <h2 class="section-title" id="games-title">Games</h2>
         </div>
         <p class="section-lead">ブラウザでそのまま遊べるゲーム作品です。</p>
@@ -674,9 +688,7 @@
 
     <section class="section" id="tools" aria-labelledby="tools-title">
       <div class="section-head reveal">
-        <p class="section-no">04</p>
         <div>
-          <p class="section-kicker">Tools</p>
           <h2 class="section-title" id="tools-title">Tools</h2>
         </div>
         <p class="section-lead">日々の暮らしにちょっと役立つWebツールです。</p>
@@ -698,7 +710,6 @@
 
     <section class="section" aria-label="IKAKOWORKSへ戻る">
       <div class="back-box reveal">
-        <p class="section-kicker">IKAKOWORKS</p>
         <h2 class="section-title">Back to Home</h2>
         <p class="back-text">インテリアアートショップ「ROOM IKAKO」とデジタル素材ショップ「Ikako Lab.」は、IKAKOWORKSのトップページで紹介しています。</p>
         <a class="btn" href="../">IKAKOWORKSトップへ</a>
