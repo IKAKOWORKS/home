@@ -581,7 +581,8 @@
     .room-links{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
 
     .intro{padding:110px 32px 40px;}
-    .intro-inner{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:end;}
+    .intro-inner{max-width:1160px;margin:0 auto;}
+    .intro-inner > div{max-width:760px;}
     .intro .hero-text{margin-bottom:0;}
 
     .news-list{list-style:none;padding:0;margin:0;border-top:1px solid var(--hairline);}
@@ -606,16 +607,15 @@
       .room-hint-sp{display:flex;position:absolute;z-index:2;left:0;right:0;bottom:118px;justify-content:center;opacity:var(--copy-o,1);}
     }
     @media (hover:none){
-      .spot-tag{opacity:1;transform:translate(-50%,calc(-100% - 12px));padding:5px 10px 6px;font-size:.86rem;}
+      .spot-tag{opacity:1;transform:translate(-50%,calc(-100% - 10px));padding:3px 11px 4px;font-size:.78rem;letter-spacing:.05em;color:var(--ink-soft);background:rgba(250,247,240,.78);border:1px solid rgba(38,34,30,.08);border-radius:999px;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);}
       .spot-tag small{display:none;}
       .spot-dot{width:10px;height:10px;margin:-5px 0 0 -5px;}
     }
     @media (hover:none) and (max-aspect-ratio:1/1){
-      .spot.sp-below .spot-tag{top:100%;transform:translate(-50%,8px);}
+      .spot.sp-below .spot-tag{top:100%;transform:translate(-50%,6px);}
     }
     @media(max-width:900px){
       .intro{padding:72px 22px 24px;}
-      .intro-inner{grid-template-columns:1fr;gap:24px;}
       .news-list a,.news-list span.news-row{grid-template-columns:auto 1fr;gap:6px 16px;padding:18px 2px;}
       .news-title{grid-column:1 / -1;}
       .news-list a .news-go{display:none;}
@@ -678,7 +678,6 @@
 
     <section class="intro" id="intro" aria-label="IKAKOWORKSについて">
       <div class="intro-inner reveal">
-        <p class="room-catch">ふたつのお店と、制作の仕事。</p>
         <div>
           <p class="hero-text">IKAKOWORKSは、インテリアアートショップ「ROOM IKAKO」と、デジタル素材ショップ「Ikako Lab.」を運営しています。EC運営のほか、デザイン制作、商品撮影、広告運用も手がけています。</p>
           <div class="hero-actions" style="margin-top:32px">
