@@ -604,7 +604,7 @@
       .room-copy .hero-title{font-size:clamp(2.4rem,11vw,4rem);margin-bottom:8px;}
       .room-copy .hero-sub{font-size:.95rem;margin-bottom:14px;}
       .room-copy .eyebrow,.room-copy .hero-sub,.room-copy .room-hint{display:none;}
-      .room-hint-sp{display:flex;position:absolute;z-index:2;left:0;right:0;bottom:118px;justify-content:center;opacity:var(--copy-o,1);}
+      .room-hint-sp{display:flex;justify-content:center;margin-top:-4px;font-size:.68rem;letter-spacing:.14em;}
     }
     @media (hover:none){
       .spot-tag{opacity:1;transform:translate(-50%,calc(-100% - 10px));padding:3px 11px 4px;font-size:.78rem;letter-spacing:.05em;color:var(--ink-soft);background:rgba(250,247,240,.78);border:1px solid rgba(38,34,30,.08);border-radius:999px;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);}
@@ -660,6 +660,8 @@
     }
     .spot-tag{top:var(--ty,var(--dy,50%));}
     @media (max-aspect-ratio:1/1){ .spot-dot{top:var(--sdy,var(--dy,50%));left:var(--sdx,50%);} }
+    .room-copy .room-hint.room-hint-sp{display:none;}
+    @media (max-aspect-ratio:1/1){ .room-copy .room-hint.room-hint-sp{display:flex;} }
   </style>
 </head>
 <body>
@@ -702,11 +704,11 @@
       </div>
       <div class="room-copy">
         <p class="room-catch">日常を、もっと豊かに。</p>
+        <p class="room-hint room-hint-sp" aria-hidden="true">部屋の中の物をタップしてください</p>
         <h1 class="hero-title" id="hero-title">IKAKOWORKS</h1>
         <p class="hero-sub">Interior art, digital design &amp; e-commerce</p>
         <p class="room-hint">部屋の中の物を押すと、それぞれのページへ移ります</p>
       </div>
-      <p class="room-hint room-hint-sp" aria-hidden="true">部屋の中の物をタップしてください</p>
       <a class="room-scroll" href="#intro">SCROLL</a>
     </section>
 
