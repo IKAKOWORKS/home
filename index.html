@@ -625,6 +625,34 @@
       .spot-dot{opacity:1;}
       .room-stage{transform:translate(-50%,-50%) !important;}
     }
+    /* ===== 2026-12-12 調整 ===== */
+    .section-head{grid-template-columns:minmax(0,1fr) minmax(0,440px);}
+    .intro-inner > div{max-width:none;}
+    .intro .hero-text{max-width:none;}
+    .service-icon{display:block;width:100%;height:auto;aspect-ratio:16/9;box-sizing:border-box;padding:30px 0 26px;background:#ece4d6;color:var(--ink);margin-bottom:26px;overflow:visible;}
+    .service-icon *{vector-effect:non-scaling-stroke;stroke-width:1.4px;}
+    .service-item{border-top:none;padding-top:0;}
+    .service-icon .ac{color:var(--rose);stroke:var(--rose);}
+    .hero-text{font-size:1rem;}
+    .section-lead{font-size:.95rem;}
+    .btn{font-size:.82rem;letter-spacing:.2em;}
+    .textlink{font-size:.82rem;letter-spacing:.16em;}
+    .edit-label{font-size:.74rem;}
+    .edit-desc{font-size:.97rem;}
+    .profile-sub{font-size:.8rem;}
+    .profile-text{font-size:.97rem;}
+    .license-box strong{font-size:.76rem;}
+    .license-box{font-size:.9rem;}
+    .tag-line{font-size:.84rem;}
+    .service-item p{font-size:.94rem;}
+    .contact-box .contact-text{font-size:.97rem;}
+    .news-date{font-size:1.15rem;}
+    .news-cat{font-size:.76rem;letter-spacing:.16em;}
+    .news-title{font-size:1rem;}
+    .news-list a .news-go{font-size:.85rem;}
+    .nav-links{font-size:.8rem;}
+    footer{font-size:.76rem;}
+    @media(max-width:900px){.section-head{grid-template-columns:1fr;}}
   </style>
 </head>
 <body>
@@ -690,16 +718,14 @@
 
     <section class="section" id="news" aria-labelledby="news-title">
       <div class="section-head reveal">
-        <p class="section-no">01</p>
         <div>
-          <p class="section-kicker">News</p>
-          <h2 class="section-title" id="news-title">Latest news</h2>
+          <h2 class="section-title" id="news-title">News</h2>
         </div>
         <p class="section-lead">IKAKOWORKSと、ROOM IKAKO・Ikako Lab.の最近のお知らせです。</p>
       </div>
       <div class="reveal">
         <ul class="news-list">
-          <li><a href="https://ikakoworks.easy-myshop.jp/c-fpage?fp=news#news-20261110-security" target="_blank" rel="noopener"><span class="news-date">2026.12.12</span><span class="news-cat">ROOM IKAKO</span><span class="news-title">セキュリティ強化のお知らせに、偽サイト・不審なメールへの注意を追記しました。</span><span class="news-go">→</span></a></li>
+          <li><a href="https://ikakoworks.easy-myshop.jp/c-fpage?fp=news#news-20261110-security" target="_blank" rel="noopener"><span class="news-date">2026.12.12</span><span class="news-cat">ROOM IKAKO</span><span class="news-title">セキュリティを強化しました。</span><span class="news-go">→</span></a></li>
           <li><span class="news-row"><span class="news-date">2026.12.05</span><span class="news-cat">IKAKOWORKS</span><span class="news-title">サイトの紹介文を読みやすく書き直しました。</span></span></li>
           <li><a href="https://ikakoworks.easy-myshop.jp/c-fpage?fp=christmas" target="_blank" rel="noopener"><span class="news-date">2026.12.02</span><span class="news-cat">ROOM IKAKO</span><span class="news-title">クリスマス特集を公開しました。</span><span class="news-go">→</span></a></li>
           <li><a href="https://ikakoworks.easy-myshop.jp/c-fpage?fp=hotel" target="_blank" rel="noopener"><span class="news-date">2026.10.02</span><span class="news-cat">ROOM IKAKO</span><span class="news-title">ホテルライクインテリア特集を公開しました。</span><span class="news-go">→</span></a></li>
@@ -710,9 +736,7 @@
 
     <section class="section" id="brands" aria-labelledby="brands-title">
       <div class="section-head reveal">
-        <p class="section-no">02</p>
         <div>
-          <p class="section-kicker">Brands</p>
           <h2 class="section-title" id="brands-title">Online shops</h2>
         </div>
         <p class="section-lead">IKAKOWORKSで運営している2つのブランドです。作品や素材は、それぞれのオンラインショップでご覧いただけます。</p>
@@ -757,9 +781,7 @@
 
     <section class="section" id="playground" aria-labelledby="playground-title">
       <div class="section-head reveal">
-        <p class="section-no">03</p>
         <div>
-          <p class="section-kicker">Playground</p>
           <h2 class="section-title" id="playground-title">Games &amp; Tools</h2>
         </div>
         <p class="section-lead">タロット占い、ブラウザゲーム、Webツールなど、IKAKOWORKSの遊び心から生まれた制作物を集めた一覧ページです。</p>
@@ -784,9 +806,7 @@
 
     <section class="section" id="about" aria-labelledby="about-title">
       <div class="section-head reveal">
-        <p class="section-no">04</p>
         <div>
-          <p class="section-kicker">About</p>
           <h2 class="section-title" id="about-title">About IKAKO</h2>
         </div>
         <p class="section-lead">EC運営とインテリア提案を中心に、ブランドづくりから販売導線の整理まで一貫して手がけています。</p>
@@ -820,9 +840,7 @@
 
     <section class="section" id="service" aria-labelledby="service-title">
       <div class="section-head reveal">
-        <p class="section-no">05</p>
         <div>
-          <p class="section-kicker">Service</p>
           <h2 class="section-title" id="service-title">What I do</h2>
         </div>
         <p class="section-lead">IKAKOWORKSの得意分野です。ブランド運営に必要な制作と、ECまわりの実務の両方を扱っています。</p>
@@ -830,17 +848,17 @@
 
       <div class="service-grid">
         <article class="service-item reveal">
-          <p class="service-number">No. 01</p>
+          <svg class="service-icon" viewBox="0 0 96 72" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="10" width="68" height="44"/><path d="M6 60h84"/><path d="M26 44V34M38 44V28M50 44V31M62 44V22" class="ac"/><path d="M24 26l13-8 12 5 15-9" class="ac"/><circle cx="64" cy="14" r="1.6" class="ac"/></svg>
           <h3>EC Direction</h3>
           <p>商品登録、売上分析、モール運営、広告運用、販売導線の整理など、オンライン販売に必要な実務に幅広く対応します。</p>
         </article>
         <article class="service-item reveal">
-          <p class="service-number">No. 02</p>
+          <svg class="service-icon" viewBox="0 0 96 72" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="6" width="38" height="50"/><rect x="24" y="12" width="26" height="38"/><path d="M37 18v26" class="ac"/><rect x="30" y="26" width="14" height="12" class="ac"/><path d="M70 62V40"/><path d="M70 46c-8-1-11-7-11-12 6 0 10 4 11 12zM70 42c1-8 5-13 12-13 0 6-4 12-12 13z"/><path d="M64 62h12l-2-7h-8z"/><path d="M6 64h84"/></svg>
           <h3>Interior &amp; Art</h3>
           <p>インテリアの雰囲気に合わせてアートを提案し、暮らしに馴染むビジュアルを制作しています。</p>
         </article>
         <article class="service-item reveal">
-          <p class="service-number">No. 03</p>
+          <svg class="service-icon" viewBox="0 0 96 72" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 56C26 18 46 14 58 30s20 14 28-4" class="ac"/><rect x="8" y="53" width="6" height="6"/><rect x="83" y="23" width="6" height="6"/><path d="M58 30l-14-12M58 30l18 10"/><circle cx="44" cy="18" r="2"/><circle cx="76" cy="40" r="2"/><path d="M40 62l6-14 6 14-6 4z"/><path d="M46 48v8"/></svg>
           <h3>Design Production</h3>
           <p>Photoshop・Illustratorを使って、販促画像、商品ページの素材、SNS用の画像など、ブランドまわりのデザインを制作します。</p>
         </article>
@@ -849,8 +867,7 @@
 
     <section class="section" id="contact" aria-labelledby="contact-title">
       <div class="contact-box reveal">
-        <p class="section-kicker">Contact</p>
-        <h2 class="section-title" id="contact-title">Get in touch</h2>
+        <h2 class="section-title" id="contact-title">Contact</h2>
         <p class="contact-text">IKAKOWORKSへのお問い合わせは、総合お問い合わせフォームからお願いいたします。ROOM IKAKO、Ikako Lab.、制作・運営に関するご連絡も、同じフォームで受け付けています。</p>
         <a class="btn btn-fill" href="https://docs.google.com/forms/d/e/1FAIpQLSf20DmiM56dYnvEVoszWnlssxy7NjQBB-hEm751DDG3hiJqcQ/viewform?usp=publish-editor" target="_blank" rel="noopener">お問い合わせフォーム</a>
       </div>
