@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>PLAYGROUND | IKAKOWORKS</title>
-  <meta name="description" content="IKAKOWORKSのゲーム＆ツール置き場。タロット占い、ブラウザゲーム、ツール、モカちゃんシリーズなど、IKAKOが制作したWeb作品の一覧です。">
+  <meta name="description" content="IKAKOWORKSのゲーム＆ツール置き場。タロット占い、ブラウザゲーム、ツール、モカちゃんシリーズ、体験型のWeb作品など、IKAKOが制作したWeb作品の一覧です。">
   <link rel="icon" type="image/png" href="../favicon_ikakoworks.png?v=1">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -469,6 +469,20 @@
       .work-label{font-size:.66rem;letter-spacing:.16em;}
       .tile-word{font-size:.82rem;}
     }
+    /* 動画で紹介する作品（ブラウザでは動かないアプリ用） */
+    .movie-work{
+      display:grid;
+      grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);
+      gap:44px;
+      align-items:center;
+      margin-top:64px;
+    }
+    .movie-work .work-visual{margin-bottom:0;}
+    .movie-work video{display:block;width:100%;aspect-ratio:16/9;background:#1b1e3d;}
+    .movie-work .work-title{font-size:1.35rem;}
+    .movie-work .work-desc{font-size:1rem;}
+    .movie-work .movie-note{font-family:var(--sans);font-size:1rem;color:var(--rose);}
+    @media(max-width:900px){.movie-work{grid-template-columns:1fr;gap:22px;margin-top:48px;}}
   </style>
 </head>
 <body>
@@ -486,6 +500,7 @@
       </button>
       <div class="nav-links" id="global-menu">
         <a href="#moca">MOCA</a>
+        <a href="#experience">EXPERIENCE</a>
         <a href="#tarot">TAROT</a>
         <a href="#games">GAMES</a>
         <a href="#tools">TOOLS</a>
@@ -499,7 +514,7 @@
       <div class="hero-inner reveal">
         <h1 class="hero-title" id="hero-title">PLAYGROUND</h1>
         <p class="hero-sub">Tarot, games &amp; little web tools</p>
-        <p class="hero-text">モカちゃんが登場するシリーズ作品、タロット占い、ブラウザゲーム、ちょっと便利なツールなど、IKAKOWORKSがつくってみたかったものを自由に並べています。すべてブラウザでそのまま遊べます。</p>
+        <p class="hero-text">モカちゃんが登場するシリーズ作品、体験型のWeb作品、タロット占い、ブラウザゲーム、ちょっと便利なツールなど、IKAKOWORKSがつくってみたかったものを自由に並べています。ほとんどの作品は、ブラウザでそのまま遊べます。</p>
       </div>
     </section>
 
@@ -567,6 +582,53 @@
           <span class="work-go">VISIT →</span>
         </a>
       </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="section-head reveal">
+        <div>
+          <h2 class="section-title" id="experience-title">Experience</h2>
+        </div>
+        <p class="section-lead">見て、触れて楽しむ体験型の作品です。音が流れますので、音量にご注意ください。</p>
+      </div>
+      <div class="work-grid reveal">
+        <a class="work-card" href="https://inochi-no-mizuumi.ikakoworks.workers.dev/" target="_blank" rel="noopener">
+          <div class="work-visual">
+            <span class="frame">
+              <img src="./img/inochi_no_mizuumi.jpg" alt="オーロラの湖の上を光のクジラが泳ぐ、いのちの湖の画面" loading="lazy">
+            </span>
+          </div>
+          <p class="work-label">Interactive / Drawing</p>
+          <h3 class="work-title">いのちの湖</h3>
+          <p class="work-desc">オーロラの湖に絵を描くと、その絵が光の生き物になって泳ぎだす作品です。一緒に湖の上も飛べます。</p>
+          <span class="work-go">OPEN →</span>
+        </a>
+        <a class="work-card" href="https://singularity.ikakoworks.workers.dev/" target="_blank" rel="noopener">
+          <div class="work-visual">
+            <span class="frame">
+              <img src="./img/singularity.jpg" alt="光の円盤をまとったブラックホールが浮かぶ、特異点の画面" loading="lazy">
+            </span>
+          </div>
+          <p class="work-label">Interactive / Space</p>
+          <h3 class="work-title">特異点 SINGULARITY</h3>
+          <p class="work-desc">ブラックホールへ落ち、時間の終わる場所にたどり着くまでの約2分間を体験する作品です。途中で周囲も見渡せます。</p>
+          <span class="work-go">OPEN →</span>
+        </a>
+      </div>
+      <article class="movie-work reveal">
+        <div class="work-visual">
+          <video controls playsinline preload="none" poster="./img/toto_room.jpg" aria-label="トトの部屋の紹介動画（約1分、音声あり）">
+            <source src="./video/toto_room.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div>
+          <p class="work-label">App / Movie</p>
+          <h3 class="work-title">トトの部屋</h3>
+          <p class="work-desc">少し生意気な黒猫「トト」と、声で会話を楽しめるアプリです。会話の中で頼むと、やることリストにも書き留めてくれます。</p>
+          <p class="work-desc">会話も声も、パソコンの中のAIが作っています。パソコン専用のため、動画でご紹介します。</p>
+          <p class="movie-note">約1分・音声あり</p>
+        </div>
+      </article>
     </section>
 
     <section class="section" id="tarot" aria-labelledby="tarot-title">
@@ -719,7 +781,7 @@
 
   <footer>
     <p>&copy; <span id="copyright-year">2026</span> IKAKOWORKS. All rights reserved.</p>
-    <p>Games / Tarot / Tools / Web works</p>
+    <p>Experience / Games / Tarot / Tools / Web works</p>
   </footer>
 
   <script>
