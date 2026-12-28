@@ -483,6 +483,9 @@
     .movie-work .work-desc{font-size:1rem;}
     .movie-work .movie-note{font-family:var(--sans);font-size:1rem;color:var(--rose);}
     @media(max-width:900px){.movie-work{grid-template-columns:1fr;gap:22px;margin-top:48px;}}
+    #toto .movie-work{margin-top:0;}
+    /* メニューが多いので、狭めのPC幅では間隔を詰める */
+    @media(min-width:901px) and (max-width:1080px){.nav-links{gap:18px;letter-spacing:.08em;}.nav-links a{white-space:nowrap;}}
   </style>
 </head>
 <body>
@@ -499,10 +502,11 @@
         <span></span>
       </button>
       <div class="nav-links" id="global-menu">
-        <a href="#moca">MOCA</a>
-        <a href="#experience">EXPERIENCE</a>
-        <a href="#tarot">TAROT</a>
+        <a href="#toto">TOTO</a>
         <a href="#games">GAMES</a>
+        <a href="#experience">EXPERIENCE</a>
+        <a href="#moca">MOCA</a>
+        <a href="#tarot">TAROT</a>
         <a href="#tools">TOOLS</a>
         <a class="nav-home" href="../">← IKAKOWORKS</a>
       </div>
@@ -515,6 +519,133 @@
         <h1 class="hero-title" id="hero-title">PLAYGROUND</h1>
         <p class="hero-sub">Tarot, games &amp; little web tools</p>
         <p class="hero-text">モカちゃんが登場するシリーズ作品、体験型のWeb作品、タロット占い、ブラウザゲーム、ちょっと便利なツールなど、IKAKOWORKSがつくってみたかったものを自由に並べています。ほとんどの作品は、ブラウザでそのまま遊べます。</p>
+      </div>
+    </section>
+
+    <section class="section" id="toto" aria-labelledby="toto-title">
+      <div class="section-head reveal">
+        <div>
+          <h2 class="section-title" id="toto-title">Toto's Room</h2>
+        </div>
+      </div>
+      <article class="movie-work reveal">
+        <div class="work-visual">
+          <video controls playsinline preload="none" poster="./img/toto_room.jpg" aria-label="トトの部屋の紹介動画（約1分、音声あり）">
+            <source src="./video/toto_room.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div>
+          <p class="work-label">App / Movie</p>
+          <h3 class="work-title">トトの部屋</h3>
+          <p class="work-desc">少し生意気な黒猫「トト」と、声で会話を楽しめるアプリです。会話の中で頼むと、やることリストにも書き留めてくれます。</p>
+          <p class="work-desc">会話も声も、パソコンの中のAIが作っています。パソコン専用のため、動画でご紹介します。</p>
+          <p class="movie-note">約1分・音声あり</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section" id="games" aria-labelledby="games-title">
+      <div class="section-head reveal">
+        <div>
+          <h2 class="section-title" id="games-title">Games</h2>
+        </div>
+        <p class="section-lead">ブラウザでそのまま遊べるゲーム作品です。</p>
+      </div>
+      <div class="work-grid reveal">
+        <a class="work-card" href="https://mogumogu-dokaan.pages.dev/" target="_blank" rel="noopener">
+          <div class="work-visual">
+            <span class="frame">
+              <img src="./img/mogumogu_dokaan.jpg" alt="ビルより大きくなったねこのモカが、海辺の街を歩いているところ" loading="lazy">
+            </span>
+          </div>
+          <p class="work-label">Game / 3D Action</p>
+          <h3 class="work-title">もぐもぐ★ドカーン</h3>
+          <p class="work-desc">おやつを食べて大きくなり、おもちゃの街をなぎ倒す3Dゲームです。ねこの「モカ」かインコの「ぴーこ」で、90秒または180秒の大あばれを楽しめます。</p>
+          <span class="work-go">PLAY →</span>
+        </a>
+        <a class="work-card" href="https://piiko-garden.pages.dev/" target="_blank" rel="noopener">
+          <div class="work-visual">
+            <span class="frame">
+              <img src="./img/piiko_garden.jpg" alt="夕暮れの島で、たまごの形の家の前に立つインコのぴーこ" loading="lazy">
+            </span>
+          </div>
+          <p class="work-label">Game / 3D</p>
+          <h3 class="work-title">ぴーこの庭</h3>
+          <p class="work-desc">空に浮かぶ島でのんびり暮らす、3Dのお散歩ゲームです。インコの「ぴーこ」かねこの「モカ」を選び、畑や釣り、なかまとの会話を楽しめます。</p>
+          <span class="work-go">PLAY →</span>
+        </a>
+        <a class="work-card" href="https://byosoku-billionaire.ikakoworks.workers.dev/" target="_blank" rel="noopener">
+          <div class="work-visual">
+            <span class="frame">
+              <img src="./img/byosoku_billionaire.jpg?v=2" alt="秒速ビリオネアのキービジュアル" loading="lazy">
+            </span>
+          </div>
+          <p class="work-label">Game / Idle</p>
+          <h3 class="work-title">秒速ビリオネア</h3>
+          <p class="work-desc">暇つぶし富豪ゲーム。不労所得を増やして大富豪になれる♪</p>
+          <span class="work-go">PLAY →</span>
+        </a>
+        <a class="work-card" href="https://ikakoworks.github.io/typing_game/" target="_blank" rel="noopener">
+          <div class="work-visual">
+            <span class="frame">
+              <div class="tile tile-typing">
+                <span class="tile-symbol">崩</span>
+                <span class="tile-word">Typing Game</span>
+              </div>
+            </span>
+          </div>
+          <p class="work-label">Game / Typing</p>
+          <h3 class="work-title">日本語タイピング崩壊ゲーム</h3>
+          <p class="work-desc">ミスをするたびに世界が崩壊していく日本語タイピングゲーム。正確に打って世界を守りましょう。</p>
+          <span class="work-go">PLAY →</span>
+        </a>
+        <a class="work-card" href="https://plicy.net/GamePlay/228185" target="_blank" rel="noopener">
+          <div class="work-visual">
+            <span class="frame">
+              <div class="tile tile-novel">
+                <span class="tile-symbol">§</span>
+                <span class="tile-word">Novel Game</span>
+              </div>
+            </span>
+          </div>
+          <p class="work-label">Novel game / Plicy</p>
+          <h3 class="work-title">せいぎのコスト</h3>
+          <p class="work-desc">「正しさ」の代償をテーマにしたノベルゲームです。ゲーム投稿サイトPlicyで公開中です。</p>
+          <span class="work-go">PLAY ON PLICY →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="section-head reveal">
+        <div>
+          <h2 class="section-title" id="experience-title">Experience</h2>
+        </div>
+        <p class="section-lead">見て、触れて楽しむ体験型の作品です。音が流れますので、音量にご注意ください。</p>
+      </div>
+      <div class="work-grid reveal">
+        <a class="work-card" href="https://inochi-no-mizuumi.ikakoworks.workers.dev/" target="_blank" rel="noopener">
+          <div class="work-visual">
+            <span class="frame">
+              <img src="./img/inochi_no_mizuumi.jpg" alt="オーロラの湖の上を光のクジラが泳ぐ、いのちの湖の画面" loading="lazy">
+            </span>
+          </div>
+          <p class="work-label">Interactive / Drawing</p>
+          <h3 class="work-title">いのちの湖</h3>
+          <p class="work-desc">オーロラの湖に絵を描くと、その絵が光の生き物になって泳ぎだす作品です。一緒に湖の上も飛べます。</p>
+          <span class="work-go">OPEN →</span>
+        </a>
+        <a class="work-card" href="https://singularity.ikakoworks.workers.dev/" target="_blank" rel="noopener">
+          <div class="work-visual">
+            <span class="frame">
+              <img src="./img/singularity.jpg" alt="光の円盤をまとったブラックホールが浮かぶ、特異点の画面" loading="lazy">
+            </span>
+          </div>
+          <p class="work-label">Interactive / Space</p>
+          <h3 class="work-title">特異点 SINGULARITY</h3>
+          <p class="work-desc">ブラックホールへ落ち、時間の終わる場所にたどり着くまでの約2分間を体験する作品です。途中で周囲も見渡せます。</p>
+          <span class="work-go">OPEN →</span>
+        </a>
       </div>
     </section>
 
@@ -584,53 +715,6 @@
       </div>
     </section>
 
-    <section class="section" id="experience" aria-labelledby="experience-title">
-      <div class="section-head reveal">
-        <div>
-          <h2 class="section-title" id="experience-title">Experience</h2>
-        </div>
-        <p class="section-lead">見て、触れて楽しむ体験型の作品です。音が流れますので、音量にご注意ください。</p>
-      </div>
-      <div class="work-grid reveal">
-        <a class="work-card" href="https://inochi-no-mizuumi.ikakoworks.workers.dev/" target="_blank" rel="noopener">
-          <div class="work-visual">
-            <span class="frame">
-              <img src="./img/inochi_no_mizuumi.jpg" alt="オーロラの湖の上を光のクジラが泳ぐ、いのちの湖の画面" loading="lazy">
-            </span>
-          </div>
-          <p class="work-label">Interactive / Drawing</p>
-          <h3 class="work-title">いのちの湖</h3>
-          <p class="work-desc">オーロラの湖に絵を描くと、その絵が光の生き物になって泳ぎだす作品です。一緒に湖の上も飛べます。</p>
-          <span class="work-go">OPEN →</span>
-        </a>
-        <a class="work-card" href="https://singularity.ikakoworks.workers.dev/" target="_blank" rel="noopener">
-          <div class="work-visual">
-            <span class="frame">
-              <img src="./img/singularity.jpg" alt="光の円盤をまとったブラックホールが浮かぶ、特異点の画面" loading="lazy">
-            </span>
-          </div>
-          <p class="work-label">Interactive / Space</p>
-          <h3 class="work-title">特異点 SINGULARITY</h3>
-          <p class="work-desc">ブラックホールへ落ち、時間の終わる場所にたどり着くまでの約2分間を体験する作品です。途中で周囲も見渡せます。</p>
-          <span class="work-go">OPEN →</span>
-        </a>
-      </div>
-      <article class="movie-work reveal">
-        <div class="work-visual">
-          <video controls playsinline preload="none" poster="./img/toto_room.jpg" aria-label="トトの部屋の紹介動画（約1分、音声あり）">
-            <source src="./video/toto_room.mp4" type="video/mp4">
-          </video>
-        </div>
-        <div>
-          <p class="work-label">App / Movie</p>
-          <h3 class="work-title">トトの部屋</h3>
-          <p class="work-desc">少し生意気な黒猫「トト」と、声で会話を楽しめるアプリです。会話の中で頼むと、やることリストにも書き留めてくれます。</p>
-          <p class="work-desc">会話も声も、パソコンの中のAIが作っています。パソコン専用のため、動画でご紹介します。</p>
-          <p class="movie-note">約1分・音声あり</p>
-        </div>
-      </article>
-    </section>
-
     <section class="section" id="tarot" aria-labelledby="tarot-title">
       <div class="section-head reveal">
         <div>
@@ -694,56 +778,6 @@
           <h3 class="work-title">時期占い ✦ タロット</h3>
           <p class="work-desc">転職や引越しなど「いつ動くか」を、3枚か5枚のカードで占う時期専門のタロットです。</p>
           <span class="work-go">PLAY →</span>
-        </a>
-      </div>
-    </section>
-
-    <section class="section" id="games" aria-labelledby="games-title">
-      <div class="section-head reveal">
-        <div>
-          <h2 class="section-title" id="games-title">Games</h2>
-        </div>
-        <p class="section-lead">ブラウザでそのまま遊べるゲーム作品です。</p>
-      </div>
-      <div class="work-grid reveal">
-        <a class="work-card" href="https://byosoku-billionaire.ikakoworks.workers.dev/" target="_blank" rel="noopener">
-          <div class="work-visual">
-            <span class="frame">
-              <img src="./img/byosoku_billionaire.jpg?v=2" alt="秒速ビリオネアのキービジュアル" loading="lazy">
-            </span>
-          </div>
-          <p class="work-label">Game / Idle</p>
-          <h3 class="work-title">秒速ビリオネア</h3>
-          <p class="work-desc">暇つぶし富豪ゲーム。不労所得を増やして大富豪になれる♪</p>
-          <span class="work-go">PLAY →</span>
-        </a>
-        <a class="work-card" href="https://ikakoworks.github.io/typing_game/" target="_blank" rel="noopener">
-          <div class="work-visual">
-            <span class="frame">
-              <div class="tile tile-typing">
-                <span class="tile-symbol">崩</span>
-                <span class="tile-word">Typing Game</span>
-              </div>
-            </span>
-          </div>
-          <p class="work-label">Game / Typing</p>
-          <h3 class="work-title">日本語タイピング崩壊ゲーム</h3>
-          <p class="work-desc">ミスをするたびに世界が崩壊していく日本語タイピングゲーム。正確に打って世界を守りましょう。</p>
-          <span class="work-go">PLAY →</span>
-        </a>
-        <a class="work-card" href="https://plicy.net/GamePlay/228185" target="_blank" rel="noopener">
-          <div class="work-visual">
-            <span class="frame">
-              <div class="tile tile-novel">
-                <span class="tile-symbol">§</span>
-                <span class="tile-word">Novel Game</span>
-              </div>
-            </span>
-          </div>
-          <p class="work-label">Novel game / Plicy</p>
-          <h3 class="work-title">せいぎのコスト</h3>
-          <p class="work-desc">「正しさ」の代償をテーマにしたノベルゲームです。ゲーム投稿サイトPlicyで公開中です。</p>
-          <span class="work-go">PLAY ON PLICY →</span>
         </a>
       </div>
     </section>
